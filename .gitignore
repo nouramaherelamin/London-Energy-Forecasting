@@ -6,6 +6,8 @@
 /*
 
 # Include only approved folders
+!/docs/
+!/docs/**
 !/gold/
 !/reports/
 !/scripts/
@@ -16,6 +18,7 @@
 # Include project files
 !/requirements.txt
 !/.gitignore
+!/.gitattributes
 !/README.md
 # V2 project
 !/v2/

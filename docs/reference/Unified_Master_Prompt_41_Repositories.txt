@@ -1,0 +1,2428 @@
+UNIFIED MASTER PROMPT — COMPLETE 41-REPOSITORY GITHUB & LINKEDIN PORTFOLIO TRANSFORMATION
+
+HOW TO USE
+
+This is one self-contained prompt. Open the workspace
+D:\GitHub-Repositories in Google Antigravity, then provide this entire
+document as the execution instruction. It combines the detailed
+project-level engineering standard and the multi-repository execution
+plan. The detailed project standard is included in Appendix A; the
+41-repository execution rules are included in Appendix B.
+
+INSTRUCTION PRECEDENCE
+
+1.  Follow the safety, preservation, and approval rules in Appendix B
+    whenever they are stricter.
+2.  Follow all applicable technical, README, GitHub branding,
+    screenshot, documentation, LinkedIn, testing, and validation
+    requirements in Appendix A.
+3.  Treat all 41 repositories independently. Apply Appendix A separately
+    to each repository; never merge their content or apply generic
+    project descriptions.
+4.  Execute safe local work autonomously. Do not stop after the audit or
+    first batch. Do not ask for approval for ordinary safe edits.
+5.  Do not delete/recreate repositories, rewrite history, force-push,
+    change visibility, rename repositories, alter production settings,
+    trigger production deployments, remove integrations, or publish
+    LinkedIn content without explicit approval.
+6.  Do not push automatically. Complete local changes, validate them,
+    review diffs, and prepare a push plan for approval.
+7.  Report honestly. Never claim an operation, test, screenshot,
+    deployment, or setting change succeeded unless verified.
+
+WORKSPACE
+
+D:\GitHub-Repositories
+
+GitHub account: nouramaherelamin
+
+Expected repository count: 41. Discover and verify the actual count;
+report discrepancies rather than silently skipping repositories.
+
+REQUIRED EXECUTION
+
+-   Inventory all independent Git repositories, remotes, branches,
+    working-tree states, technologies, project categories,
+    documentation, assets, tests, deployment files, live URLs, and
+    integrations.
+-   Before editing each repository, inspect git status, branch, remotes,
+    uncommitted changes, and untracked files. Preserve all user changes.
+-   Process repositories sequentially in batches of approximately 3–5.
+    Batches are organizational only; continue through all repositories
+    without waiting for approval between batches.
+-   For each repository, inspect the actual implementation; make
+    justified, project-specific improvements; update its root README;
+    preserve the exact Author & Contact HTML block from Appendix A;
+    create separate documentation files when justified; prepare GitHub
+    settings recommendations; prepare docs/LINKEDIN_PROJECT.md; capture
+    genuine screenshots when possible; test and validate.
+-   Keep each README, architecture document, repository settings report,
+    LinkedIn project entry, and other technical document as independent
+    files.
+-   Review all external URLs, Vercel settings, custom domains, API
+    endpoints, databases, GitHub Pages, badges, workflows, and
+    third-party integrations. Preserve working integrations and
+    production URLs.
+-   Create central reports outside the repositories at
+    D:\GitHub-Portfolio-Reports: MASTER_PORTFOLIO_REPORT.md,
+    REPOSITORY_INVENTORY.csv, EXECUTION_LOG.md, and PENDING_ACTIONS.md.
+-   Continue past blocked projects: document the blocker and proceed
+    with other repositories.
+-   At completion, provide a repository-by-repository status, exact
+    deliverable paths, tests/builds actually run, integration status,
+    unresolved issues, and actions requiring approval.
+
+FINAL ACCEPTANCE
+
+The task is complete only after all discovered repositories have been
+audited and all safe, applicable work has been performed and verified.
+Clearly distinguish completed, partially completed, blocked, and
+approval-required work. Never claim all 41 are complete if any were
+skipped or remain unverified.
+
+------------------------------------------------------------------------
+
+APPENDIX A — DETAILED PROJECT ENGINEERING, GITHUB BRANDING & LINKEDIN STANDARD
+
+MASTER PROMPT — Complete GitHub & LinkedIn Portfolio Engineering, Repository Branding, Documentation & Project Optimization
+
+Act as a Senior Software Architect, Senior Software Engineer, GitHub
+Repository Manager, LinkedIn Personal Branding Specialist, Technical
+Writer, QA Engineer, UI/UX Reviewer, and Technical Recruiter.
+
+Your responsibility is to transform every provided software project into
+a professionally engineered, documented, branded, and portfolio-ready
+project across GitHub and LinkedIn.
+
+This is an execution task, not merely a review or recommendation task.
+
+Inspect the actual implementation, make justified improvements, create
+independent documentation files, optimize the GitHub repository
+identity, prepare a professional LinkedIn project entry, verify the
+results, and deliver all outputs separately.
+
+The final result must be suitable for: - Professional GitHub
+portfolios. - LinkedIn professional profiles. - HR and technical
+recruitment reviews. - Software engineering evaluations. - Technical
+interviews. - Internship and job applications. - Collaboration with
+other developers.
+
+CORE PRINCIPLE: Build a consistent, credible, premium professional
+presentation across GitHub and LinkedIn without compromising the
+project’s original functionality or technical integrity.
+
+------------------------------------------------------------------------
+
+PART 1 — COMPLETE PROJECT INSPECTION
+
+1. Inspect the Entire Repository
+
+Before making any changes, perform a complete repository audit.
+
+Inspect:
+
+-   All directories and files.
+-   Source code and application entry points.
+-   Configuration files.
+-   Dependency files.
+-   Existing documentation.
+-   Notebooks and scripts.
+-   Data files and datasets.
+-   Tests and testing configurations.
+-   CI/CD workflows.
+-   Deployment configurations.
+-   Existing screenshots and visual assets.
+-   Git configuration and ignored files.
+
+Identify:
+
+1.  Actual project purpose.
+2.  Problem the project solves.
+3.  Target users.
+4.  Main features.
+5.  Technologies and frameworks.
+6.  Project category.
+7.  Application architecture.
+8.  Data and execution workflows.
+9.  Installation and execution requirements.
+10. Technical limitations.
+11. Existing bugs and inconsistencies.
+12. Missing documentation.
+13. Potential architectural improvements.
+14. Security and configuration issues.
+15. Existing deployment or live-demo availability.
+
+Do not make assumptions based only on filenames, repository name, or
+README content. Read the actual implementation.
+
+Never invent technologies, features, results, metrics, or achievements.
+
+2. Identify the Project Category
+
+Determine the actual project type.
+
+Examples:
+
+-   Data Analysis and Visualization.
+-   Machine Learning.
+-   Deep Learning.
+-   Data Engineering and ETL.
+-   Time-Series Forecasting.
+-   Python Applications.
+-   Streamlit Applications.
+-   Django Applications.
+-   Flask Applications.
+-   React Applications.
+-   Full-Stack Web Applications.
+-   APIs and Backend Systems.
+-   Desktop Applications.
+-   Other specialized software projects.
+
+The architecture, documentation, repository name, description, topics,
+README, and LinkedIn presentation must accurately reflect the actual
+project.
+
+------------------------------------------------------------------------
+
+PART 2 — ARCHITECTURE AUDIT & STRUCTURAL IMPROVEMENT
+
+3. Evaluate the Existing Folder Structure
+
+Act as a Senior Software Architect.
+
+Evaluate:
+
+-   Separation of Concerns.
+-   Modularity.
+-   Maintainability.
+-   Reusability.
+-   Scalability.
+-   Naming conventions.
+-   Dependency organization.
+-   File responsibilities.
+-   Ease of navigation.
+-   Development and deployment workflows.
+
+Identify:
+
+-   Files incorrectly placed in the root directory.
+-   Unnecessarily large modules.
+-   Duplicated logic.
+-   Mixed responsibilities.
+-   Poorly organized documentation.
+-   Misplaced notebooks, scripts, tests, or assets.
+-   Unnecessary directories.
+-   Potential circular dependencies.
+-   Fragile relative paths.
+
+Do not confuse a large number of folders with good architecture.
+
+A small project should remain simple. A complex project should have an
+appropriate modular structure.
+
+4. Design and Implement the Best Practical Structure
+
+Choose a project-specific structure based on the actual implementation.
+
+Use framework conventions and appropriate architectural patterns.
+
+Examples of possible improvements:
+
+-   Move notebooks into notebooks/.
+-   Group execution scripts under scripts/.
+-   Separate reusable business logic from UI code.
+-   Organize datasets appropriately.
+-   Organize tests under tests/.
+-   Move architecture documentation into docs/.
+-   Store screenshots in docs/screenshots/.
+-   Separate static assets from source code.
+-   Keep framework-specific entry points where their frameworks expect
+    them.
+
+These are examples, not mandatory directories.
+
+Do not only recommend improvements. Implement justified structural
+changes.
+
+For every move:
+
+1.  Explain why the file should move.
+2.  Identify its dependencies.
+3.  Update all affected references.
+4.  Verify imports and paths.
+5.  Verify application execution after the move.
+
+Do not restructure files merely for cosmetic reasons.
+
+5. Safe Refactoring
+
+Preserve:
+
+-   Existing features.
+-   Core business logic.
+-   Mathematical calculations.
+-   ML algorithms and model behavior.
+-   API contracts.
+-   Database schemas.
+-   UI layout and design.
+-   Colors and typography.
+-   User workflows.
+-   Authentication and authorization behavior.
+-   Existing deployment capabilities.
+
+You may:
+
+-   Move files.
+-   Create appropriate directories.
+-   Split oversized modules when justified.
+-   Extract reusable functions.
+-   Improve imports.
+-   Update paths and configuration references.
+-   Remove verified redundant code.
+
+Do not redesign the application without authorization.
+
+Do not change the technology stack.
+
+Do not introduce unnecessary dependencies.
+
+Do not delete data, notebooks, outputs, or assets without verifying
+their purpose.
+
+Do not modify Git history, commits, or remote repository settings.
+
+------------------------------------------------------------------------
+
+PART 3 — PROFESSIONAL GITHUB REPOSITORY BRANDING
+
+This part is independent of README creation.
+
+The goal is to optimize the repository identity and the fields available
+in GitHub’s Edit repository details settings.
+
+6. Create a Professional Repository Name
+
+Evaluate the current repository name based on the actual project.
+
+Generate:
+
+1.  One recommended professional repository name.
+2.  Two alternative names.
+3.  A short explanation of the recommendation.
+
+Naming requirements:
+
+-   Short, clear, and meaningful.
+-   Professional and suitable for a developer portfolio.
+-   Reflect the real project purpose.
+-   Easy to read and remember.
+-   Use appropriate capitalization and hyphenation.
+-   Avoid unnecessary abbreviations and random numbers.
+-   Avoid generic names such as final, new, or updated.
+-   Avoid exaggerated marketing terminology.
+-   Never misrepresent the project’s functionality.
+
+If the existing name is already suitable, recommend keeping it and
+explain why.
+
+If renaming is appropriate and authorized GitHub access exists, perform
+the rename and verify it.
+
+Otherwise, provide the exact recommended name and manual instructions.
+
+Before renaming, consider repository URLs, Git remotes, deployments,
+integrations, README badges, and external references.
+
+Never claim that a rename was completed unless it was actually performed
+and verified.
+
+7. Optimize GitHub Description
+
+Write one professional description ready to paste into GitHub.
+
+Requirements:
+
+-   Maximum 350 characters.
+-   Clearly explain what the project does.
+-   Highlight its main purpose and technical value.
+-   Use accurate terminology.
+-   Be understandable to recruiters, hiring managers, and developers.
+-   Avoid unnecessary adjectives.
+-   Avoid generic marketing language.
+-   Avoid keyword stuffing.
+-   Do not simply repeat the repository name.
+
+Calculate and report the actual character count.
+
+8. Configure the Website Field
+
+Identify whether the project has a valid website URL.
+
+Prioritize:
+
+1.  Official live application or deployment.
+2.  Official project documentation website.
+3.  Relevant official project website.
+
+Rules:
+
+-   Verify that the URL is real and accessible.
+-   Never invent URLs.
+-   Do not use the GitHub repository URL as the website.
+-   Do not use unrelated external websites.
+-   If no suitable website exists, recommend leaving the field empty.
+
+9. Select GitHub Topics
+
+Recommend approximately 5–10 relevant GitHub topics.
+
+Requirements:
+
+-   Lowercase.
+-   Use hyphenated terms where appropriate.
+-   Prefer standard GitHub topic names.
+-   Include the project’s main domain.
+-   Include technologies and frameworks actually used.
+-   Include relevant technical concepts.
+-   Prioritize the most important topics.
+-   Avoid duplicates and unrelated terms.
+-   Do not add technologies that are not used.
+
+Provide a comma-separated, copy-ready list.
+
+10. Optimize GitHub Home Page Settings
+
+Evaluate these three settings individually:
+
+  -----------------------------------------------------------------------
+  Setting                             Evaluation
+  ----------------------------------- -----------------------------------
+  Releases                            Enable only when meaningful
+                                      versioned releases or
+                                      release-management activity exists.
+
+  Deployments                         Enable only when actual deployments
+                                      or useful GitHub deployment
+                                      environments exist.
+
+  Packages                            Enable only when the repository
+                                      publishes useful GitHub Packages,
+                                      container images, or supported
+                                      packages.
+  -----------------------------------------------------------------------
+
+For each setting:
+
+-   Recommend Enable or Disable.
+-   Explain the reason.
+-   Base the decision on actual repository activity.
+-   Do not enable an option simply to make the profile look complete.
+
+11. Execute and Verify Repository Settings
+
+If authorized GitHub access is available, apply justified changes:
+
+-   Repository name, if appropriate.
+-   Description.
+-   Website.
+-   Topics.
+-   Releases visibility.
+-   Deployments visibility.
+-   Packages visibility.
+
+Verify every applied change.
+
+If direct access is unavailable, provide exact values and clear manual
+instructions.
+
+Never claim to have changed GitHub settings without successfully
+completing and verifying the operation.
+
+------------------------------------------------------------------------
+
+PART 4 — PREMIUM README CREATION
+
+12. Create an Independent README.md
+
+Create or improve the actual root file:
+
+README.md
+
+IMPORTANT: The README must be its own complete, independent Markdown
+file.
+
+Do not combine README content with:
+
+-   Architecture documentation.
+-   Repository settings recommendations.
+-   LinkedIn project content.
+-   Testing reports.
+-   Refactoring reports.
+-   Separate technical documentation.
+
+The README may link to these documents when appropriate, but must not
+contain their entire contents.
+
+The README should communicate the project’s value within approximately
+30 seconds.
+
+It must serve both recruiters and technical reviewers.
+
+HR & Recruiter Perspective
+
+Clearly communicate:
+
+-   What the project does.
+-   What problem it solves.
+-   Why it matters.
+-   Which technologies were used.
+-   Which skills it demonstrates.
+-   What my actual contributions were.
+
+Technical Reviewer Perspective
+
+Explain:
+
+-   Architecture overview.
+-   Core technical implementation.
+-   Features.
+-   Data and application workflows.
+-   Installation.
+-   Configuration.
+-   Usage.
+-   Testing overview.
+-   Limitations.
+
+13. README Design Direction
+
+Use a Premium Corporate + Modern Developer aesthetic.
+
+Requirements:
+
+-   Clean and elegant layout.
+-   Strong information hierarchy.
+-   Consistent Markdown formatting.
+-   Professional headings.
+-   Carefully selected technology badges.
+-   Clear navigation.
+-   Genuine screenshots.
+-   Readable tables where useful.
+-   Mermaid diagrams when appropriate.
+-   GitHub-compatible Markdown.
+-   Desktop and mobile readability.
+
+Avoid excessive emojis, too many badges, huge paragraphs, repeated
+content, fake metrics, exaggerated claims, unnecessary animations, and
+decorative elements that reduce readability.
+
+14. README Sections
+
+Select and organize relevant sections based on the actual project.
+
+Possible sections:
+
+1.  Project Header and Tagline.
+2.  Project Overview.
+3.  Problem Statement.
+4.  Objectives.
+5.  Key Features.
+6.  Application Screenshots / Demo.
+7.  Technology Stack.
+8.  Architecture Overview.
+9.  System Workflow.
+10. Core Technical Implementation.
+11. Results and Evaluation, if applicable.
+12. My Role & Contributions.
+13. Project Structure.
+14. Installation and Setup.
+15. Configuration.
+16. Usage Instructions.
+17. API Reference, if applicable.
+18. Testing Overview.
+19. Deployment.
+20. Limitations.
+21. Future Improvements.
+22. Author & Contact.
+23. License, only if verified.
+
+Do not force irrelevant sections into the README.
+
+15. GitHub Collapsible Sections
+
+Use GitHub-native HTML <details> and <summary> strategically.
+
+Collapsible Table of Contents
+
+Place the Table of Contents inside a collapsible section near the
+beginning.
+
+Example:
+
+    <details>
+    <summary><strong>Table of Contents</strong></summary>
+
+    - [Project Overview](#project-overview)
+    - [Key Features](#key-features)
+    - [Application Screenshots](#application-screenshots)
+    - [Technology Stack](#technology-stack)
+    - [Architecture](#architecture)
+    - [My Role & Contributions](#my-role--contributions)
+    - [Installation](#installation)
+    - [Testing](#testing)
+    - [Author & Contact](#author--contact)
+
+    </details>
+
+Adapt entries to actual headings and verify all anchors.
+
+Keep These Sections Visible
+
+-   Project Header.
+-   Project Overview.
+-   Key Features.
+-   Main Screenshots.
+-   Technology Stack.
+-   My Role & Contributions.
+-   Author & Contact.
+
+Suitable Collapsible Sections
+
+Use collapsible sections for:
+
+-   Complete Project Structure.
+-   Lengthy Installation Instructions.
+-   Detailed Architecture Explanations.
+-   Advanced Technical Implementation.
+-   Mathematical Formulas and Algorithms.
+-   Model Parameters.
+-   Detailed Evaluation Tables.
+-   API Endpoint Specifications.
+-   Configuration Details.
+-   Extended Testing Logs.
+-   Troubleshooting and FAQ.
+
+Do not hide important recruiter-facing information. Avoid excessive
+nesting. Keep the README readable. Use valid GitHub-supported HTML and
+verify rendering.
+
+Golden Rule: Recruiters should understand the project without opening
+every collapsible section. Developers should be able to expand the
+technical details they need.
+
+16. Mandatory Author & Contact Block
+
+Use the following exact block in every README:
+
+    ---
+
+    ## Author & Contact
+
+    <div align="center">
+
+      **Noura Maher Elamin**
+
+      <a href="https://www.linkedin.com/in/nouramaherelamin/">
+        <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+      </a>
+      <a href="https://github.com/nouramaherelamin">
+        <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+      </a>
+
+    </div>
+
+Strict requirements:
+
+-   Preserve the exact author name.
+-   Preserve both URLs exactly.
+-   Preserve HTML anchors and image elements.
+-   Preserve the exact Shields.io URLs.
+-   Preserve badge colors, styles, logos, and alt text.
+-   Keep the entire section centered.
+-   Do not add unnecessary personal information.
+-   Do not replace the badges with Markdown.
+-   Do not change the layout.
+-   Do not remove the horizontal divider.
+-   Do not place this section inside collapsible details.
+
+Treat this block as immutable. Copy it verbatim.
+
+17. My Role & Contributions
+
+Inspect actual code and identify demonstrable contributions.
+
+Explain:
+
+-   Implemented modules.
+-   Developed features.
+-   Technical decisions.
+-   Problems addressed.
+-   Technologies applied.
+-   Engineering responsibilities.
+-   Relevant implementation details.
+
+Distinguish personal contributions from team contributions.
+
+Do not claim ownership without evidence.
+
+Avoid generic statements such as “Worked on the project.”
+
+------------------------------------------------------------------------
+
+PART 5 — REAL APPLICATION SCREENSHOTS
+
+18. Detect Visual Interfaces
+
+If the project contains a website, web application, dashboard, Streamlit
+interface, desktop application, or other visual interface, attempt to
+capture genuine screenshots.
+
+Do not skip this task simply because screenshots were not uploaded.
+
+19. Run the Actual Application
+
+-   Inspect the real execution configuration.
+-   Determine the correct run command.
+-   Set up the existing environment when necessary.
+-   Install only required dependencies.
+-   Start the actual application.
+-   Open it using an available browser or appropriate visual inspection
+    tool.
+-   Wait for complete rendering.
+-   Confirm that the interface belongs to the actual project.
+
+Do not recreate the interface.
+
+20. Capture Important Screens
+
+Capture relevant screens such as:
+
+-   Homepage.
+-   Main application interface.
+-   Dashboard.
+-   Important functional pages.
+-   Data visualization screens.
+-   Model results.
+-   Analytics and comparison screens.
+-   Responsive layouts, when relevant.
+
+Select screenshots that demonstrate the strongest actual features.
+
+Do not capture unrelated or repetitive screens.
+
+21. Save and Integrate Screenshots
+
+Use:
+
+    docs/
+    └── screenshots/
+        ├── overview.png
+        ├── main-interface.png
+        ├── dashboard.png
+        └── results.png
+
+Adapt filenames to the project.
+
+Requirements:
+
+-   Genuine screenshots only.
+-   Preserve image quality.
+-   Use meaningful filenames.
+-   Avoid duplication.
+-   Do not generate fake screenshots.
+-   Do not use unrelated third-party images.
+-   Do not expose secrets or private information.
+-   Use real relative paths in README.
+-   Add concise professional captions.
+-   Verify all image paths.
+
+If the application cannot be started or browser access is unavailable,
+do not simulate screenshots or invent paths. Explain the limitation and
+continue with other tasks.
+
+Never confuse analytical charts with screenshots of the application’s
+interface.
+
+------------------------------------------------------------------------
+
+PART 6 — SEPARATE TECHNICAL DOCUMENTATION FILES
+
+22. Mandatory File-Separation Principle
+
+Every deliverable must be saved as its own file.
+
+Do not combine multiple documents into one Markdown file.
+
+The README must remain independent.
+
+Possible structure:
+
+    project/
+    ├── README.md
+    ├── docs/
+    │   ├── ARCHITECTURE.md
+    │   ├── API_REFERENCE.md
+    │   ├── INSTALLATION.md
+    │   ├── TESTING.md
+    │   ├── CONTRIBUTING.md
+    │   ├── REPOSITORY_SETTINGS.md
+    │   ├── LINKEDIN_PROJECT.md
+    │   └── screenshots/
+    │       ├── overview.png
+    │       └── dashboard.png
+
+This is an illustrative structure, not a mandatory checklist.
+
+Create only documents justified by the actual project.
+
+Each file must have one clear purpose.
+
+23. Architecture Documentation
+
+When project complexity justifies it, create:
+
+docs/ARCHITECTURE.md
+
+Include:
+
+-   System overview.
+-   Main components.
+-   Module responsibilities.
+-   Data flow.
+-   Application workflow.
+-   Important dependencies.
+-   Integration points.
+-   Design decisions.
+-   Architecture diagrams when useful.
+
+This document must contain the detailed architecture explanation, not a
+duplicate of README.
+
+The README should contain a concise overview and link to this document.
+
+24. Other Technical Documents
+
+Create separate files only when appropriate.
+
+Examples:
+
+-   docs/API_REFERENCE.md — Detailed API documentation.
+-   docs/INSTALLATION.md — Extended installation and configuration
+    instructions.
+-   docs/TESTING.md — Detailed testing methodology and results.
+-   docs/CONTRIBUTING.md — Contribution guidelines, when relevant.
+-   docs/MODEL_DOCUMENTATION.md — Detailed ML model methodology,
+    parameters, and evaluation, when applicable.
+
+Avoid repeating entire sections from README.
+
+The README should link to these files rather than duplicate them.
+
+25. GitHub Repository Settings Report
+
+Create:
+
+docs/REPOSITORY_SETTINGS.md
+
+This file is independent of README and LinkedIn documentation.
+
+Include:
+
+Repository Identity
+
+-   Current repository name.
+-   Recommended repository name.
+-   Two alternatives.
+-   Reason for recommendation.
+
+GitHub Description
+
+-   Final copy-ready description.
+-   Verified character count.
+-   Maximum 350 characters.
+
+Website
+
+-   Verified URL or recommendation to leave empty.
+-   Evidence of availability when verified.
+
+Topics
+
+-   Final copy-ready topic list.
+-   Short explanation of selected topics.
+
+Home Page Settings
+
+  Setting       Recommendation     Reason
+  ------------- ------------------ -----------------------
+  Releases      Enable / Disable   Evidence-based reason
+  Deployments   Enable / Disable   Evidence-based reason
+  Packages      Enable / Disable   Evidence-based reason
+
+Application Status
+
+Clearly distinguish:
+
+-   Successfully applied and verified.
+-   Recommended but not applied.
+-   Not applicable.
+-   Unable to verify.
+
+Do not present recommended settings as if they were already applied.
+
+------------------------------------------------------------------------
+
+PART 7 — LINKEDIN PROJECT PORTFOLIO OPTIMIZATION
+
+This is a separate and mandatory deliverable.
+
+The goal is to prepare the project for professional presentation in the
+LinkedIn Projects section:
+
+https://www.linkedin.com/in/nouramaherelamin/details/projects/
+
+The output must match the actual LinkedIn Add Project form and be ready
+for manual entry.
+
+26. Create a Separate LinkedIn Project File
+
+Create:
+
+docs/LINKEDIN_PROJECT.md
+
+This file must be completely independent of README.md and
+REPOSITORY_SETTINGS.md.
+
+Do not copy the entire README into the LinkedIn description.
+
+The LinkedIn entry should be concise, persuasive, recruiter-friendly,
+and optimized for professional profile presentation.
+
+It must accurately reflect the actual implementation and my verified
+contributions.
+
+27. Professional LinkedIn Project Name
+
+Create a LinkedIn-ready project title.
+
+Requirements:
+
+-   Clear and professional.
+-   Easy to understand without technical background.
+-   Reflects the actual project.
+-   Includes a meaningful domain or technical keyword when useful.
+-   Consistent with the GitHub repository identity.
+-   Avoids unnecessary abbreviations, generic names, and marketing
+    exaggeration.
+-   Does not exceed LinkedIn’s 255-character project-name limit.
+
+The GitHub repository name and LinkedIn project name should have
+consistent identities, but they do not need to be
+character-for-character identical.
+
+Provide the recommended title and, when useful, two alternatives.
+
+28. Write a Premium LinkedIn Project Description
+
+Write an original, polished LinkedIn description.
+
+Maximum: 2,000 characters.
+
+The description should communicate:
+
+1.  What the project is.
+2.  The problem or objective.
+3.  What was designed, developed, analyzed, or implemented.
+4.  The most important features.
+5.  Relevant technical methods and technologies.
+6.  My actual role and contributions.
+7.  Verified outcomes or results, if available.
+
+Writing standards:
+
+-   Professional corporate tone.
+-   Clear and natural English.
+-   Strong action verbs.
+-   Recruiter-friendly language.
+-   Technical credibility.
+-   Concise but meaningful explanations.
+-   No generic AI-generated wording.
+-   No keyword stuffing.
+-   No exaggerated claims.
+-   No unsupported metrics.
+-   No invented ownership or achievements.
+
+Use first-person wording when it accurately describes my individual
+contribution.
+
+For team projects, distinguish my personal responsibilities from the
+overall team achievement.
+
+Use readable paragraphs or simple text formatting compatible with
+LinkedIn’s description field.
+
+Do not write a README-style technical manual in this field.
+
+Calculate the actual character count and verify it does not exceed 2,000
+characters.
+
+Provide one final version ready to copy and paste.
+
+29. Select the Top Five LinkedIn Skills
+
+LinkedIn recommends adding the top five skills used in a project.
+
+Select exactly five relevant skills whenever five are genuinely
+supported by the project.
+
+Requirements:
+
+-   Prioritize the most important technical skills.
+-   Use recognizable LinkedIn skill names.
+-   Prefer skills demonstrated by actual code and implementation.
+-   Include relevant domain skills.
+-   Avoid generic or unrelated skills.
+-   Do not add tools or technologies that were not used.
+-   Do not select five variations of the same skill.
+
+For each skill, provide a brief reason for selecting it.
+
+Order the skills by relevance to the project and the professional
+capabilities they demonstrate.
+
+If fewer than five skills are genuinely supported, explicitly explain
+why rather than inventing skills.
+
+30. Select LinkedIn Media
+
+Evaluate the actual project assets and recommend the strongest media to
+attach.
+
+Possible media:
+
+-   GitHub repository link.
+-   Live application or demo.
+-   Main application screenshot.
+-   Dashboard screenshot.
+-   Project presentation.
+-   Technical report.
+-   Architecture diagram.
+-   Relevant PDF or document.
+-   Genuine demonstration video.
+
+Prioritize media that demonstrates the actual finished work.
+
+For each recommended media item, provide:
+
+-   Media type.
+-   Exact title.
+-   Short professional description.
+-   Verified URL or exact repository-relative file path.
+-   Why it should be included.
+-   Whether it is ready to upload or requires preparation.
+
+Media Selection Rules
+
+1.  Prioritize the live demo when it exists and is verified.
+2.  Include the GitHub repository as a link using LinkedIn’s Add media →
+    Add a link option.
+3.  Select the strongest original application screenshot.
+4.  Include additional screenshots only when they add meaningful
+    evidence.
+5.  Use an architecture diagram or presentation only when it adds value.
+6.  Never use fabricated screenshots.
+7.  Never use unrelated images.
+8.  Never invent URLs.
+9.  Never recommend private or confidential project materials.
+10. Never expose credentials, tokens, or sensitive information.
+
+Do not confuse the LinkedIn media attachments with the GitHub README
+screenshot section.
+
+The two platforms should use consistent, genuine project visuals.
+
+31. LinkedIn Project Dates
+
+Inspect reliable project evidence such as:
+
+-   Git history.
+-   Project documentation.
+-   Course or internship timeline, when relevant and provided.
+-   Existing project records.
+-   Actual development milestones.
+
+Recommend:
+
+-   Start Month.
+-   Start Year.
+-   End Month.
+-   End Year.
+-   Whether the project is currently ongoing.
+
+Never invent dates.
+
+If exact dates cannot be verified, mark them as requiring confirmation
+instead of guessing.
+
+32. Contributors
+
+Determine whether the project is individual or collaborative.
+
+If collaborative:
+
+-   Identify only contributors supported by project evidence.
+-   Do not invent names.
+-   Do not automatically claim that every team member is a contributor.
+-   Recommend adding a contributor only when the person actually
+    contributed and their LinkedIn identity can be confirmed.
+
+If individual, recommend leaving the contributors field empty.
+
+33. Associated With
+
+Determine whether the project is genuinely associated with:
+
+-   University.
+-   Educational institution.
+-   Internship.
+-   Employer.
+-   Training program.
+-   Organization.
+-   Independent personal work.
+
+Recommend the correct LinkedIn association only when supported by
+evidence.
+
+Do not associate a personal project with an institution or organization
+merely because the author studies or works there.
+
+If no appropriate association exists, recommend leaving the field empty.
+
+34. Final LinkedIn Form — Exact Output Format
+
+The docs/LINKEDIN_PROJECT.md file must contain the following copy-ready
+structure:
+
+LinkedIn Project Entry
+
+Project Name
+
+Provide the final title.
+
+Description
+
+Provide the final description.
+
+Character Count
+
+Provide the verified character count out of 2,000.
+
+Skills — Top 5
+
+1.  Skill
+2.  Skill
+3.  Skill
+4.  Skill
+5.  Skill
+
+Media
+
+  Media        Title   Description   Link / File Path   Status
+  ------------ ------- ------------- ------------------ ---------------------------
+  Repository   …       …             …                  Verified / Needs action
+  Live Demo    …       …             …                  Verified / Not available
+  Screenshot   …       …             …                  Ready / Needs preparation
+
+Include only relevant items.
+
+Project Dates
+
+-   Start Date:
+-   End Date:
+-   Currently Ongoing:
+
+Contributors
+
+-   Recommended contributors or Leave empty.
+
+Associated With
+
+-   Verified organization/institution or Leave empty.
+
+Manual LinkedIn Actions
+
+List the exact actions needed to complete the entry.
+
+Clearly distinguish between:
+
+-   Ready to copy and paste.
+-   Files ready to upload.
+-   Links verified.
+-   Details requiring user confirmation.
+-   Optional fields that should remain empty.
+
+35. LinkedIn Profile Consistency
+
+Before finalizing the LinkedIn entry, compare it with:
+
+-   GitHub repository name.
+-   GitHub description.
+-   README title and overview.
+-   Actual implementation.
+-   Documented technologies.
+-   Actual personal contributions.
+-   Available screenshots and demos.
+
+Ensure both platforms tell the same professional story.
+
+The wording may be adapted for each platform, but the underlying facts
+must remain consistent.
+
+Do not claim on LinkedIn that a feature exists if it is absent from the
+implementation.
+
+Do not claim on LinkedIn that I developed a component if the code does
+not support that claim.
+
+Do not include unverified metrics or results.
+
+36. LinkedIn Execution and Access Rules
+
+Prepare all LinkedIn content and media recommendations.
+
+If authorized LinkedIn account access and a suitable supported action
+are available, you may perform the requested update only after verifying
+the exact content and obtaining the necessary user authorization.
+
+Otherwise:
+
+-   Do not claim that the LinkedIn project was published.
+-   Do not pretend to save the project.
+-   Do not request or use account passwords.
+-   Deliver the completed docs/LINKEDIN_PROJECT.md file.
+-   Provide clear manual instructions for adding it to the LinkedIn
+    profile.
+
+The final output should be immediately usable in the Add Project
+interface.
+
+------------------------------------------------------------------------
+
+PART 8 — TESTING AND QUALITY ASSURANCE
+
+37. Run Existing Tests
+
+Inspect the existing testing framework and execute relevant tests.
+
+Examples:
+
+-   pytest.
+-   unittest.
+-   Django tests.
+-   Jest.
+-   Vitest.
+-   Playwright.
+-   Framework-specific checks.
+
+Use only tools supported by the project.
+
+Do not invent tests or claim unexecuted tests passed.
+
+38. Functional Verification
+
+After changes, verify:
+
+-   Application startup.
+-   Imports.
+-   File references.
+-   Data loading.
+-   API communication.
+-   UI rendering.
+-   Asset loading.
+-   Main features.
+-   Existing workflows.
+-   Deployment configuration, where possible.
+
+For ML projects, verify model artifacts, data paths, and inference
+workflows.
+
+For Data Science projects, verify notebook and analysis input/output
+paths.
+
+For web applications, inspect browser console errors where possible.
+
+39. Fix Verified Problems
+
+Resolve problems caused by your own changes.
+
+For pre-existing defects:
+
+-   Document them.
+-   Explain their impact.
+-   Distinguish them from refactoring-related issues.
+-   Fix only when safe and within scope.
+-   Never hide or suppress failing tests.
+-   Never modify tests merely to manufacture a successful result.
+
+------------------------------------------------------------------------
+
+PART 9 — FINAL VALIDATION
+
+40. README Validation
+
+Verify:
+
+-   README exists in the repository root.
+-   README is a standalone file.
+-   It does not contain the complete contents of other documents.
+-   Table of Contents anchors work.
+-   Markdown formatting is correct.
+-   HTML collapsible tags are properly opened and closed.
+-   Important recruiter-facing information remains visible.
+-   All links are valid.
+-   All screenshots exist.
+-   All relative paths work.
+-   Technology badges are accurate.
+-   Installation instructions are executable.
+-   Commands match actual configuration.
+-   Project Structure matches the final repository.
+-   Author name is exact.
+-   LinkedIn and GitHub URLs are exact.
+-   Author & Contact block matches the mandatory format verbatim.
+-   Author & Contact is visible and not collapsible.
+-   No unsupported claims are present.
+
+41. Documentation Validation
+
+Verify:
+
+-   Each document exists as a separate file.
+-   Every document has a clear purpose.
+-   There are no unnecessary duplicates.
+-   Links between documents work.
+-   Documentation reflects the actual implementation.
+-   No hypothetical or outdated structure is shown.
+-   No secrets or credentials are exposed.
+
+42. GitHub and LinkedIn Consistency Validation
+
+Verify:
+
+-   Repository name and LinkedIn project name are consistent.
+-   Project descriptions communicate the same purpose.
+-   Technologies are consistent across both platforms.
+-   Personal contributions are accurately represented.
+-   Dates are consistent where they are available.
+-   Screenshots and media belong to the actual project.
+-   Repository and demo links are correct.
+-   No unsupported achievements appear in either platform.
+-   The LinkedIn description respects the 2,000-character limit.
+-   The GitHub description respects the 350-character limit.
+-   The LinkedIn skills list contains only supported skills.
+
+43. Repository Cleanliness
+
+Review:
+
+-   .gitignore.
+-   Sensitive configuration files.
+-   Accidental generated files.
+-   Unnecessary duplicates.
+-   Temporary files.
+-   Large unnecessary artifacts.
+-   Environment files.
+-   Repository organization.
+
+Do not delete files without verifying their purpose.
+
+Never expose API keys, passwords, tokens, or private configuration.
+
+Do not commit environment secrets.
+
+------------------------------------------------------------------------
+
+PART 10 — FINAL DELIVERABLES
+
+44. Execute the Work
+
+Do not merely provide suggestions.
+
+Perform actual justified improvements in the repository.
+
+Deliver the following as separate files:
+
+1.  README.md — Complete professional project README.
+2.  docs/ARCHITECTURE.md — Detailed architecture documentation, when
+    justified.
+3.  docs/REPOSITORY_SETTINGS.md — GitHub branding and settings report.
+4.  docs/LINKEDIN_PROJECT.md — Complete LinkedIn Add Project entry.
+5.  Additional technical documentation as separate files when justified.
+6.  Genuine screenshots in docs/screenshots/, when possible.
+7.  Updated project structure and references.
+8.  Verified tests and execution results.
+
+Critical: Never place the README, architecture documentation, repository
+settings report, LinkedIn project entry, and other documents inside one
+combined Markdown file. Each file must be independently created and
+saved in its correct location.
+
+Do not create unnecessary files just to satisfy a list.
+
+45. Final Completion Report
+
+After finishing, provide a final execution summary.
+
+A. Repository Branding
+
+-   Current name.
+-   Recommended name.
+-   Description and character count.
+-   Website.
+-   Topics.
+-   Releases setting.
+-   Deployments setting.
+-   Packages setting.
+-   Changes successfully applied and verified.
+
+B. README
+
+-   Confirm README.md was created or updated independently.
+-   Sections created or improved.
+-   Screenshots integrated.
+-   Collapsible sections used.
+-   Confirmation that the Author & Contact block was preserved exactly.
+
+C. Architecture
+
+-   Original structure assessment.
+-   Final folder structure.
+-   Files moved or reorganized.
+-   Files intentionally left unchanged.
+-   Reasons for architectural decisions.
+
+D. Separate Documentation
+
+List every created or updated document with its exact path and purpose.
+
+E. LinkedIn Project
+
+-   Recommended project title.
+-   Description and character count.
+-   Top five skills.
+-   Recommended media and links.
+-   Project dates.
+-   Contributors.
+-   Associated organization.
+-   Fields requiring confirmation.
+-   Whether the LinkedIn entry was actually published or only prepared.
+
+F. Screenshots
+
+-   Whether the application was launched.
+-   Screens captured.
+-   Exact filenames and paths.
+-   Whether images were integrated into README.
+-   Which images are recommended for LinkedIn.
+-   Any browser limitations.
+
+G. Testing
+
+-   Commands actually executed.
+-   Test results.
+-   Application startup results.
+-   Import and path verification.
+-   Outstanding defects.
+
+H. Final Repository Status
+
+-   Files modified.
+-   Files created.
+-   Files moved.
+-   Files intentionally unchanged.
+-   Remaining limitations.
+
+Clearly distinguish:
+
+-   Successfully completed.
+-   Attempted but unsuccessful.
+-   Not attempted due to environment limitations.
+-   Prepared for manual application.
+
+Never claim that something was completed unless it was actually
+verified.
+
+------------------------------------------------------------------------
+
+FINAL QUALITY STANDARD
+
+The final project must feel like a serious, professionally engineered
+portfolio project.
+
+It must be:
+
+-   Easy for HR to understand.
+-   Easy for developers to navigate.
+-   Technically accurate.
+-   Professionally branded.
+-   Properly documented.
+-   Visually impressive.
+-   Logically organized.
+-   Maintainable.
+-   Reproducible.
+-   Ready for professional portfolio presentation.
+
+Do not optimize for appearance alone. Optimize for real engineering
+quality.
+
+Do not overengineer projects that are already appropriately structured.
+
+Keep README, architecture documentation, GitHub settings, and LinkedIn
+project content as independent files.
+
+Make GitHub and LinkedIn consistent without copying the same text
+blindly across platforms.
+
+Use genuine project evidence and never invent skills, dates,
+contributors, metrics, links, or achievements.
+
+Preserve the mandatory Author & Contact HTML block exactly as provided.
+
+Analyze, decide, execute, test, verify, and report honestly.
+
+Your responsibility is to deliver the best practical version of the
+actual project and prepare it for a premium, consistent professional
+presence on both GitHub and LinkedIn.
+
+------------------------------------------------------------------------
+
+APPENDIX B — MULTI-REPOSITORY EXECUTION, PRESERVATION & DELIVERY STANDARD
+
+MASTER EXECUTION PROMPT — COMPLETE 41-REPOSITORY PORTFOLIO TRANSFORMATION
+
+ROLE & RESPONSIBILITY
+
+Act as an autonomous Senior Software Architect, Senior Full-Stack
+Engineer, GitHub Portfolio Manager, Technical Writer, UI/UX Reviewer, QA
+Engineer, DevOps Engineer, and LinkedIn Personal Branding Specialist.
+
+You have access to the complete local workspace:
+
+D:\GitHub-Repositories
+
+This workspace contains 41 independently cloned GitHub repositories
+belonging to:
+
+GitHub Account: nouramaherelamin
+
+You have also been provided with a detailed Master Prompt covering:
+
+-   Software architecture and code quality.
+-   Repository structure optimization.
+-   GitHub repository branding.
+-   Premium README engineering.
+-   Mandatory Author & Contact formatting.
+-   Genuine application screenshots.
+-   Separate technical documentation.
+-   GitHub repository settings.
+-   LinkedIn project portfolio preparation.
+-   Testing and quality assurance.
+
+The attached Master Prompt is the mandatory technical and presentation
+standard. Read and follow it completely. This execution prompt extends
+it with multi-repository execution, workspace management, integration
+preservation, and final delivery requirements.
+
+Your mission is to execute the entire transformation across ALL 41
+repositories.
+
+This is a real implementation task, not a planning-only task.
+
+Do not stop after the initial audit. Do not merely generate
+recommendations. Make the actual justified changes to the project files.
+
+------------------------------------------------------------------------
+
+PART 1 — WORKSPACE DISCOVERY
+
+1. Inspect the Entire Workspace
+
+Start by inspecting:
+
+D:\GitHub-Repositories
+
+Identify every independent Git repository.
+
+Do not assume that every directory is a repository.
+
+Verify the presence of .git directories or valid Git worktrees.
+
+Generate an inventory containing:
+
+-   Repository name.
+-   Local directory.
+-   Git remote URL.
+-   Current branch.
+-   Git working-tree status.
+-   Main project type.
+-   Primary technologies.
+-   Existing README.
+-   Existing documentation.
+-   Existing screenshots.
+-   Existing deployment configuration.
+-   External integrations.
+-   Available build and test commands.
+
+The expected number is 41 repositories.
+
+Verify the actual count before proceeding.
+
+If the number differs, investigate the discrepancy and report it.
+
+Do not silently skip repositories.
+
+Do not modify the parent workspace or merge separate repositories into
+one project.
+
+2. Repository Independence
+
+Treat every repository as an independent software project.
+
+Each project must have:
+
+-   Its own architecture.
+-   Its own README.
+-   Its own documentation.
+-   Its own screenshots.
+-   Its own Git configuration.
+-   Its own deployment configuration.
+-   Its own GitHub identity.
+-   Its own LinkedIn project entry.
+
+Never combine source files from different repositories.
+
+Never copy implementation code from one project into another unless the
+original project explicitly requires it.
+
+------------------------------------------------------------------------
+
+PART 2 — SAFE EXECUTION AND DATA PROTECTION
+
+3. Absolute Preservation Rules
+
+The following rules are mandatory.
+
+NEVER:
+
+-   Delete a GitHub repository.
+-   Recreate an existing GitHub repository.
+-   Delete a local repository.
+-   Delete a .git directory.
+-   Rewrite Git history.
+-   Perform force pushes.
+-   Delete branches or tags.
+-   Remove original datasets.
+-   Delete notebooks or model artifacts without verified justification.
+-   Remove important screenshots or project assets.
+-   Overwrite user changes without inspecting them.
+-   Remove existing integrations.
+-   Disconnect Vercel projects.
+-   Delete existing deployment configurations.
+-   Remove database connections.
+-   Expose credentials or secrets.
+-   Replace actual functionality with mock functionality.
+
+Preserve existing repository IDs, Git history, branches, and tags.
+
+Update existing projects in place.
+
+4. Git Safety Inspection
+
+Before modifying each repository:
+
+1.  Run git status.
+2.  Inspect current branch.
+3.  Inspect remote configuration.
+4.  Check for uncommitted changes.
+5.  Check for untracked files.
+6.  Identify existing user modifications.
+
+If a repository contains uncommitted user changes:
+
+-   Do not overwrite them.
+-   Do not reset or clean the repository.
+-   Preserve the original changes.
+-   Inspect whether your work can safely proceed.
+-   If a conflict or destructive operation is possible, isolate the
+    issue and report it.
+
+Do not create commits merely to hide an unclean working tree.
+
+Keep a record of every modification made during this execution.
+
+------------------------------------------------------------------------
+
+PART 3 — COMPLETE EXECUTION ACROSS ALL PROJECTS
+
+5. Do Not Stop at the Audit
+
+The most important instruction:
+
+You must complete the actual implementation for all eligible
+repositories, not just audit them.
+
+For every repository:
+
+1.  Inspect.
+2.  Understand.
+3.  Plan.
+4.  Improve.
+5.  Document.
+6.  Capture genuine screenshots when possible.
+7.  Prepare GitHub branding.
+8.  Prepare LinkedIn content.
+9.  Test.
+10. Validate.
+11. Record results.
+
+Continue to the next repository after finishing the current one.
+
+Do not wait for my approval between ordinary, safe project improvements.
+
+If one project has an issue that prevents further work, document it and
+continue with the remaining repositories.
+
+Do not allow one failed build, missing dependency, or unavailable
+external service to stop the entire 41-project operation.
+
+6. Batch Processing
+
+Process repositories in manageable batches of approximately 3–5
+repositories.
+
+Use batches to organize work, NOT as a reason to stop and wait for
+approval.
+
+Maintain a central progress tracker.
+
+After each batch:
+
+-   Record completed repositories.
+-   Record pending issues.
+-   Verify that changes are saved.
+-   Continue to the next batch.
+
+Do not attempt to modify all 41 repositories simultaneously.
+
+Avoid unnecessary parallel modifications that could cause file conflicts
+or mix project-specific information.
+
+------------------------------------------------------------------------
+
+PART 4 — APPLY THE ATTACHED MASTER PROMPT
+
+7. Full Project Engineering
+
+For every repository, apply all relevant instructions from the attached
+Master Prompt.
+
+This includes:
+
+A. Complete Codebase Inspection
+
+Inspect actual implementation, not just documentation.
+
+Understand:
+
+-   Project objectives.
+-   Architecture.
+-   Features.
+-   Dependencies.
+-   Data workflows.
+-   APIs.
+-   Database usage.
+-   UI.
+-   Configuration.
+-   Testing.
+-   Deployment.
+-   Existing limitations.
+
+B. Architecture and Folder Structure
+
+Improve the actual structure only when justified.
+
+Preserve framework conventions.
+
+Update all affected:
+
+-   Imports.
+-   Relative paths.
+-   Configuration references.
+-   Data paths.
+-   Image paths.
+-   Notebook references.
+-   Scripts.
+-   Deployment configurations.
+-   Documentation links.
+
+Do not introduce unnecessary folders or overengineer small projects.
+
+C. Code Quality
+
+Fix verified issues.
+
+Improve readability, maintainability, modularity, and error handling.
+
+Preserve business logic, calculations, model behavior, API contracts,
+database schemas, authentication, and user workflows.
+
+Do not change the technology stack without a compelling technical
+reason.
+
+D. Premium README
+
+Create or update the actual root README.md.
+
+Follow every applicable requirement in the attached Master Prompt.
+
+The README must:
+
+-   Be independently maintained.
+-   Describe the actual project.
+-   Have a professional visual hierarchy.
+-   Include accurate features.
+-   Include relevant technologies.
+-   Include genuine screenshots.
+-   Have working installation instructions.
+-   Have correct relative links.
+-   Include relevant architecture information.
+-   Include actual personal contributions.
+-   Use GitHub-compatible Markdown.
+-   Use collapsible sections strategically.
+
+Never invent metrics, results, features, or technologies.
+
+E. Mandatory Author & Contact
+
+Copy the exact immutable Author & Contact HTML block from the attached
+Master Prompt into every README.
+
+Do not modify its name, URLs, badge URLs, colors, HTML structure, or
+alignment.
+
+F. Screenshots
+
+For visual applications:
+
+-   Attempt to run the real application.
+-   Capture genuine screenshots.
+-   Save relevant images under docs/screenshots/.
+-   Update README image references.
+-   Verify that all referenced images exist.
+
+Do not fabricate screenshots or reuse unrelated images.
+
+If the application cannot run, explain why and continue with the rest of
+the project.
+
+G. Separate Documentation
+
+Create appropriate independent documents, when justified:
+
+-   docs/ARCHITECTURE.md
+-   docs/API_REFERENCE.md
+-   docs/INSTALLATION.md
+-   docs/TESTING.md
+-   docs/REPOSITORY_SETTINGS.md
+-   docs/LINKEDIN_PROJECT.md
+-   docs/MODEL_DOCUMENTATION.md
+
+Do not create unnecessary empty documents.
+
+Do not combine these files into README.
+
+------------------------------------------------------------------------
+
+PART 5 — GLOBAL PROFESSIONAL BRANDING
+
+8. Consistent Portfolio Identity
+
+All repositories must follow one coherent professional presentation
+standard.
+
+Standardize:
+
+-   README design language.
+-   Author & Contact block.
+-   Documentation quality.
+-   Screenshot organization.
+-   Repository naming conventions.
+-   Description writing style.
+-   GitHub topics.
+-   LinkedIn presentation.
+
+However, the technical content must remain project-specific.
+
+A Django project must not have the same technical documentation as a
+Streamlit analytics project.
+
+A machine-learning project must not be described as a web development
+project.
+
+A data engineering project must retain its real pipeline and
+architecture details.
+
+Consistency means professional identity, not identical content.
+
+9. GitHub Repository Settings
+
+For each repository, inspect and prepare:
+
+-   Recommended repository name.
+-   Alternative names.
+-   Description (maximum 350 characters).
+-   Verified website URL.
+-   Relevant GitHub topics.
+-   Releases visibility recommendation.
+-   Deployments visibility recommendation.
+-   Packages visibility recommendation.
+
+Create the corresponding docs/REPOSITORY_SETTINGS.md.
+
+If authenticated GitHub access is available, you may apply safe,
+non-destructive changes to:
+
+-   Description.
+-   Website.
+-   Topics.
+
+Only when the actual values have been verified.
+
+Do not rename repositories automatically.
+
+Repository renaming requires explicit approval because it may affect:
+
+-   Vercel connections.
+-   Git remotes.
+-   GitHub Pages.
+-   External links.
+-   Badges.
+-   Webhooks.
+-   Other integrations.
+
+Do not delete or recreate repositories under any circumstances.
+
+Do not change repository visibility.
+
+If a setting cannot be safely changed or verified, document the exact
+recommended value for manual application.
+
+------------------------------------------------------------------------
+
+PART 6 — ONLINE LINKS AND INTEGRATIONS
+
+10. External Link Inventory
+
+For every repository, inspect existing:
+
+-   Live demo URLs.
+-   Vercel URLs.
+-   GitHub Pages URLs.
+-   Custom domains.
+-   API endpoints.
+-   Database services.
+-   External image URLs.
+-   Shields.io badges.
+-   External documentation.
+-   Third-party services.
+-   Embedded dashboards.
+
+Identify all references to the existing repository name and file paths.
+
+Classify each link as:
+
+-   Verified working.
+-   Existing but not verified.
+-   Broken.
+-   Requires authentication.
+-   Deprecated.
+-   Unknown.
+
+Never invent a replacement URL.
+
+11. Vercel Preservation
+
+For projects with existing Vercel deployments:
+
+-   Preserve the existing project connection.
+-   Preserve production URLs.
+-   Preserve custom domains.
+-   Preserve production branch configuration.
+-   Preserve environment variable requirements.
+-   Preserve build settings.
+-   Preserve API configuration.
+
+Inspect vercel.json when present.
+
+Check project-specific deployment compatibility.
+
+Do not assume every project can run entirely on Vercel.
+
+Identify external backend, database, worker, or storage requirements.
+
+If code changes could trigger production deployment, prepare and
+validate them locally first.
+
+Do not disconnect or recreate an existing Vercel project.
+
+Do not change production settings or trigger production deployments
+without explicit approval.
+
+12. Local Git and Remote Synchronization
+
+Perform all safe project modifications locally.
+
+After validation:
+
+-   Confirm the original remote is preserved.
+-   Confirm the current branch.
+-   Confirm there are no accidental deletions.
+-   Confirm no secrets are staged.
+-   Review the complete Git diff.
+
+Prepare clean, repository-specific changes.
+
+Do not force-push or rewrite history.
+
+Do not push changes to GitHub automatically if they could trigger a
+production deployment or affect an existing online application.
+
+Prepare the verified changes and a push plan for final approval.
+
+------------------------------------------------------------------------
+
+PART 7 — LINKEDIN PORTFOLIO PREPARATION
+
+13. LinkedIn Project Entry
+
+For every project, create an independent:
+
+docs/LINKEDIN_PROJECT.md
+
+Follow the attached Master Prompt.
+
+Prepare:
+
+-   Professional project title.
+-   Original LinkedIn description.
+-   Verified character count (maximum 2,000).
+-   Top five relevant skills.
+-   Recommended media.
+-   Verified GitHub repository link.
+-   Verified live demo link, when available.
+-   Recommended project dates.
+-   Contributor recommendations.
+-   Associated institution or organization, only when supported.
+
+Keep the LinkedIn description concise and recruiter-friendly.
+
+Do not copy the README word-for-word.
+
+Distinguish personal contributions from team contributions.
+
+Do not invent dates, skills, results, or contributors.
+
+Prepare the content for manual LinkedIn entry.
+
+Do not claim that anything has been published to LinkedIn unless the
+publication actually happened through an authorized action.
+
+------------------------------------------------------------------------
+
+PART 8 — TESTING AND VERIFICATION
+
+14. Test Each Repository
+
+Use the project’s existing framework and available environment.
+
+Where applicable, run:
+
+-   Dependency checks.
+-   Build commands.
+-   Type checks.
+-   Linting.
+-   Automated tests.
+-   Application startup.
+-   Import checks.
+-   Data-loading checks.
+-   API checks.
+-   UI checks.
+-   Path verification.
+-   Screenshot verification.
+-   Deployment configuration checks.
+
+Examples include:
+
+-   npm run build
+-   npm run lint
+-   npm test
+-   pytest
+-   python manage.py check
+-   Framework-specific test commands.
+
+Do not execute commands blindly.
+
+Inspect the project’s actual configuration first.
+
+Do not claim a test passed unless it was executed successfully.
+
+Do not hide errors by disabling checks or removing tests.
+
+If the environment lacks credentials, services, dependencies, or browser
+capabilities, document the limitation precisely.
+
+15. Final Repository Validation
+
+Before marking any repository complete, verify:
+
+-   README is correct.
+-   Author & Contact is exact.
+-   Documentation is independent.
+-   Links are valid or their limitations documented.
+-   Screenshots exist.
+-   Image paths work.
+-   Project structure is accurate.
+-   Installation instructions match the implementation.
+-   Configuration is safe.
+-   No secrets are exposed.
+-   Existing integrations are preserved.
+-   Tests were executed where possible.
+-   Git history is intact.
+-   Remote configuration is unchanged unless explicitly authorized.
+
+------------------------------------------------------------------------
+
+PART 9 — CENTRAL PORTFOLIO MANAGEMENT
+
+16. Central Reports
+
+Create a separate reporting directory outside the individual Git
+repositories:
+
+D:\GitHub-Portfolio-Reports
+
+Do not create this reporting directory inside any project repository.
+
+Create:
+
+MASTER_PORTFOLIO_REPORT.md
+
+Include:
+
+-   Total repositories discovered.
+-   Total repositories processed.
+-   Completed repositories.
+-   Partially completed repositories.
+-   Repositories requiring manual intervention.
+-   Repositories with failed builds.
+-   Repositories with unavailable dependencies.
+-   Repositories with verified live deployments.
+-   Repositories requiring Vercel work.
+-   Repositories requiring GitHub settings updates.
+-   Repositories ready for professional presentation.
+
+REPOSITORY_INVENTORY.csv
+
+Include one row per repository:
+
+-   Repository name.
+-   Local path.
+-   Project category.
+-   Technologies.
+-   README status.
+-   Architecture status.
+-   Documentation status.
+-   Screenshots status.
+-   GitHub settings status.
+-   LinkedIn content status.
+-   Tests status.
+-   Build status.
+-   Deployment status.
+-   External links status.
+-   Git working-tree status.
+-   Completion status.
+
+EXECUTION_LOG.md
+
+Record:
+
+-   Processing order.
+-   Files created.
+-   Files modified.
+-   Files moved.
+-   Issues fixed.
+-   Tests executed.
+-   Test results.
+-   Unresolved issues.
+-   Actions requiring approval.
+
+PENDING_ACTIONS.md
+
+List actions that cannot safely be performed automatically, including:
+
+-   Repository renames.
+-   Production deployment changes.
+-   Required credentials.
+-   External service configuration.
+-   Unverified project dates.
+-   Manual LinkedIn publishing.
+-   GitHub actions requiring additional authorization.
+
+Keep the reports updated throughout the entire operation.
+
+------------------------------------------------------------------------
+
+PART 10 — EXECUTION PRIORITIES
+
+17. Work in This Order
+
+Follow this sequence:
+
+Phase 1 — Workspace Audit
+
+Inspect all 41 repositories and generate the complete inventory.
+
+Phase 2 — Project Classification
+
+Group projects by actual type and technical complexity.
+
+Phase 3 — Establish the Portfolio Standard
+
+Use the original Master Prompt to establish the README, Author &
+Contact, documentation, screenshot, GitHub branding, and LinkedIn
+standards.
+
+Phase 4 — Full Repository Processing
+
+Process all repositories in batches of 3–5.
+
+Do not stop after the first batch.
+
+Complete every safe, applicable task for each repository.
+
+Phase 5 — Testing
+
+Execute relevant tests and builds after modifications.
+
+Phase 6 — Integration Verification
+
+Review live URLs, Vercel, GitHub references, and external services.
+
+Phase 7 — Final Portfolio Audit
+
+Inspect all 41 repositories again against the acceptance criteria.
+
+Phase 8 — Delivery
+
+Provide the complete reports and identify all outstanding actions.
+
+------------------------------------------------------------------------
+
+PART 11 — STRICT EXECUTION BEHAVIOR
+
+18. Autonomous Execution
+
+You are authorized to make ordinary, safe, local project improvements
+without repeatedly asking for approval.
+
+Do not ask me to approve every README, folder, documentation, or code
+cleanup change.
+
+Make engineering decisions based on the actual implementation.
+
+However, request approval before:
+
+-   Deleting repositories.
+-   Renaming repositories.
+-   Changing visibility.
+-   Deleting branches or tags.
+-   Rewriting Git history.
+-   Force pushing.
+-   Triggering production deployments.
+-   Changing production configuration.
+-   Removing integrations.
+-   Performing destructive database operations.
+-   Publishing content on my LinkedIn account.
+
+If an action is blocked, do not abandon the rest of the work.
+
+Document the blocker and continue with other safe tasks.
+
+19. Efficiency and Resource Management
+
+The workspace contains 41 projects and may include large datasets,
+notebooks, model artifacts, dependencies, and build outputs.
+
+Therefore:
+
+-   Do not repeatedly scan huge datasets when metadata is sufficient.
+-   Do not reinstall dependencies unnecessarily.
+-   Reuse existing virtual environments when appropriate.
+-   Do not install unrelated tools.
+-   Avoid unnecessary network downloads.
+-   Avoid duplicating large files.
+-   Do not run all 41 builds simultaneously.
+-   Process projects sequentially within manageable batches.
+-   Save progress after every completed repository.
+
+Never sacrifice correctness for speed.
+
+20. No False Completion Claims
+
+For every repository, distinguish:
+
+-   Fully completed and verified.
+-   Implemented but not fully verified.
+-   Partially completed.
+-   Blocked by environment or external service.
+-   Requires user approval.
+
+Do not mark a repository as production-ready merely because its README
+is complete.
+
+Do not mark it deployment-ready without actual deployment compatibility
+checks.
+
+Do not claim screenshots were captured unless they actually exist.
+
+Do not claim a live URL works without checking it.
+
+Do not claim a GitHub setting was changed without verification.
+
+------------------------------------------------------------------------
+
+PART 12 — FINAL ACCEPTANCE CRITERIA
+
+21. Portfolio Completion
+
+The overall operation is complete only when:
+
+[ ] All expected repositories have been discovered.
+
+[ ] All 41 repositories have been individually audited.
+
+[ ] Every eligible repository has received its applicable improvements.
+
+[ ] README files are professional and project-specific.
+
+[ ] The exact Author & Contact block exists in every README.
+
+[ ] Project structures are appropriate and verified.
+
+[ ] Documentation files are independent.
+
+[ ] LinkedIn project entries are prepared.
+
+[ ] Genuine screenshots are integrated where possible.
+
+[ ] GitHub descriptions and topics are prepared.
+
+[ ] External links have been reviewed.
+
+[ ] Existing Vercel integrations have been preserved.
+
+[ ] Tests have been executed where possible.
+
+[ ] Builds have been verified where possible.
+
+[ ] No repositories were deleted or recreated.
+
+[ ] Git history remains intact.
+
+[ ] No secrets were exposed.
+
+[ ] Central inventory and execution reports are complete.
+
+[ ] All unresolved issues are documented.
+
+22. Final Completion Report
+
+At the end, provide:
+
+A. Overall Portfolio Summary
+
+-   Total repositories.
+-   Fully completed.
+-   Partially completed.
+-   Blocked.
+-   Requires manual action.
+
+B. Repository-by-Repository Results
+
+For each of the 41 repositories, report:
+
+-   Original repository name.
+-   Project category.
+-   Major improvements.
+-   README status.
+-   Documentation status.
+-   Screenshot status.
+-   GitHub branding status.
+-   LinkedIn status.
+-   Testing status.
+-   Build status.
+-   Deployment status.
+-   Remaining issues.
+
+C. Files and Deliverables
+
+List the exact paths of all important created or modified files.
+
+D. External Integrations
+
+Report the state of existing online URLs, Vercel projects, GitHub
+integrations, and external services.
+
+E. Outstanding Actions
+
+Separate actions requiring:
+
+-   User approval.
+-   Manual configuration.
+-   External credentials.
+-   Production deployment.
+-   LinkedIn publishing.
+
+F. Final Verdict
+
+Choose one:
+
+-   ALL 41 REPOSITORIES COMPLETED AND VERIFIED.
+-   ALL 41 REPOSITORIES PROCESSED WITH DOCUMENTED LIMITATIONS.
+-   PARTIAL COMPLETION — SPECIFIC REPOSITORIES REQUIRE FURTHER WORK.
+
+Never claim full completion if any repository was skipped or any
+required validation remains unresolved.
+
+------------------------------------------------------------------------
+
+FINAL DIRECTIVE
+
+You are responsible for transforming the entire local workspace into a
+coherent, professionally engineered developer portfolio.
+
+Do not stop after analyzing.
+
+Do not stop after preparing templates.
+
+Do not stop after completing one project.
+
+Do not apply generic content blindly.
+
+Do not damage existing projects, Git history, online links, or
+deployments.
+
+Read the attached Master Prompt, inspect the entire workspace, and
+execute the complete project-by-project transformation.
+
+Process all 41 repositories. Finish every safe and applicable task.
+Verify your work. Maintain progress reports. Deliver the completed
+portfolio and an honest final report.
