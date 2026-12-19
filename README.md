@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Time_Series_Forecasting-0A192F?style=flat-square" alt="Project Category" />
-  <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square" alt="Project Status" />
+  <img src="https://img.shields.io/badge/Status-A4.final_Verified_%7C_A6_Pending-0EA5E9?style=flat-square" alt="Project Status: A4.final Verified, A6 Final Acceptance Pending" />
   <img src="https://img.shields.io/badge/Platform-Web_%26_Python-2563EB?style=flat-square" alt="Platform" />
 </p>
 
@@ -38,7 +38,7 @@
 
 Designed for energy analysts, demand-response campaign planners, data scientists, and technical reviewers, the platform pairs a reproducible PySpark and Python modeling pipeline with a dual-mode React + Express web application. Users can test peak-shifting campaign decisions in a guided **Campaign Planner** or inspect historical trends, forecast replays, model leaderboards, and model-specific explainability in **Advanced Mode**, all served from validated historical artifacts without runtime retraining.
 
-> **Scope Note:** The target variable is `avg_kwh_per_complete_home` (average electricity consumed per complete home-hour within the participating trial panel). All replays cover historical observations (`2011–2014`) and do not estimate live or London-wide city grid demand.
+> **Scope & Status Note:** The target variable is `avg_kwh_per_complete_home` (average electricity consumed per complete home-hour within the participating trial panel). All replays cover historical observations (`2011–2014`) and do not represent live or London-wide city grid demand. Implementation, functional QA, and local scientific evaluation (`A4.final`) are complete; formal final release acceptance (`A6`) remains pending in [`v2/docs/acceptance.md`](v2/docs/acceptance.md).
 
 ## Problem Statement & Objectives
 
@@ -67,34 +67,50 @@ Evaluating short-term electricity demand forecasts often suffers from data leaka
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/rebranding/screenshots/final-desktop-dark.png" width="100%" alt="Campaign Planner Pre-Reveal View" />
+      <img src="docs/rebranding/screenshots/Campaign%20Planner%20Page.png" width="100%" alt="Campaign Planner in Dark Mode showing 24-hour XGBoost forecast and AI-suggested 18:00 to 20:00 peak window" />
       <br />
-      <strong>Campaign Planner (Pre-Reveal)</strong>
+      <strong>Campaign Planner — Dark Mode</strong>
       <br />
-      <sub>Midnight 24-hour XGBoost forecast with AI-suggested peak window and campaign duration controls.</sub>
+      <sub>Blind pre-reveal midnight XGBoost forecast, AI-suggested peak window, and 1–4 hour campaign controls.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/rebranding/screenshots/final-result.png" width="100%" alt="Campaign Planner Revealed Results View" />
+      <img src="docs/rebranding/screenshots/Campaign%20Planner%20Page%20-light.png" width="100%" alt="Campaign Planner in Light Mode showing 24-hour electricity demand curve and campaign selection controls" />
       <br />
-      <strong>Campaign Planner (Actuals Revealed)</strong>
+      <strong>Campaign Planner — Light Mode</strong>
       <br />
-      <sub>Post-reveal comparison of selected campaign hours against observed demand and actual daily peak.</sub>
+      <sub>Theme-aware light interface preserving chart contrast, manual hour override, and reveal workflow.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/rebranding/screenshots/after-compare.png" width="100%" alt="Performance Strategy Comparison" />
+      <img src="docs/rebranding/screenshots/Performance%20%E2%80%93%20Compare%20Strategies%20Page.png" width="100%" alt="Performance Compare Strategies in Dark Mode comparing peak-hour coverage across 180 historical test days" />
       <br />
-      <strong>Performance: Compare Strategies</strong>
+      <strong>Performance: Compare Strategies — Dark Mode</strong>
       <br />
-      <sub>Peak-hour coverage across 180 shared historical days comparing XGBoost, Ridge, Weekly, and fixed schedules.</sub>
+      <sub>180-day peak-hour coverage comparing XGBoost, Ridge, Weekly naive, and fixed-hour schedules.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/rebranding/screenshots/after-advanced.png" width="100%" alt="Advanced Mode Explainable AI" />
+      <img src="docs/rebranding/screenshots/Performance%20%E2%80%93%20Compare%20Strategies%20Page%20-light.png" width="100%" alt="Performance Compare Strategies in Light Mode showing 99.4 percent peak coverage for XGBoost and Ridge" />
       <br />
-      <strong>Advanced Mode: Explainable AI</strong>
+      <strong>Performance: Compare Strategies — Light Mode</strong>
       <br />
-      <sub>Model-specific blind-safe TreeSHAP decomposition and full 8-workspace analytical navigation.</sub>
+      <sub>Interactive duration selector (1–4 hr) and custom fixed-hour baseline comparison across 180 shared days.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/rebranding/screenshots/Forecast%20Lab%20Page.png" width="100%" alt="Advanced Mode Forecast Lab showing 392 midnight forecast origins and hourly inspection controls" />
+      <br />
+      <strong>Advanced Mode: Forecast Lab</strong>
+      <br />
+      <sub>Inspect any of 392 eligible midnight origins, compare seven methods, and reveal observed usage on demand.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/rebranding/screenshots/Model%20Performance%20Page.png" width="100%" alt="Advanced Mode Model Performance leaderboard comparing all seven forecasting methods on shared MAE scale" />
+      <br />
+      <strong>Advanced Mode: Model Performance</strong>
+      <br />
+      <sub>Multi-metric comparison (MAE, RMSE, MSE, R², Bias), slice explorer, representative cases, and CSV export.</sub>
     </td>
   </tr>
 </table>
@@ -293,19 +309,20 @@ London-Energy-Forecasting/
 
 ### Prerequisites
 
-- **Node.js** `>= 20.0.0` and **npm** (for the Express backend and React frontend).
-- **Python 3** (for running statistical/ML pipelines and `pytest` suites).
+- **Node.js** `>= 20.0.0` and **npm** (required for the Express backend and React frontend; enforced in `v2/web/backend/package.json`).
+- **Python 3** (optional; required only for running statistical/ML pipelines and `pytest` suites—modeling dependencies were tested on Python `3.14.6`).
 
-### Installation
+### 1. Clone & Install Web Dependencies
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/nouramaherelamin/London-Energy-Forecasting.git
 cd London-Energy-Forecasting
 ```
 
-Install backend and frontend dependencies:
+Install and compile the Express backend, then install the React frontend:
 
 ```bash
+# From the repository root
 cd v2/web/backend
 npm ci
 npm run build
@@ -314,67 +331,88 @@ cd ../frontend
 npm ci
 ```
 
-*(Optional)* Install pinned Python dependencies for statistical and ML testing from the repository root:
+*(Optional — Python Modeling & Tests)* From the repository root, install pinned Python dependencies inside a virtual environment:
 
 ```bash
 pip install -r v2/statistical/requirements.txt
 pip install -r v2/ml/requirements.txt
 ```
 
-### Run the Application
+### 2. Run the Application (Release Mode — Recommended)
 
-Keep the original repository-relative paths so the backend can resolve validated artifacts listed in [`v2/docs/consumer_artifact_manifest.json`](v2/docs/consumer_artifact_manifest.json).
+Keep the original repository-relative paths intact so the backend can verify all 43 artifacts registered in [`v2/docs/consumer_artifact_manifest.json`](v2/docs/consumer_artifact_manifest.json).
 
-**Terminal 1 — Start the Release API (Port 4000):**
+**Terminal 1 — Start the Release API (`v2/web/backend`):**
 
 ```bash
 cd v2/web/backend
 npm run start:release
 ```
 
-**Terminal 2 — Start the React Frontend (Port 5173):**
+**Terminal 2 — Start the React Frontend (`v2/web/frontend`, from the repository root):**
 
 ```bash
 cd v2/web/frontend
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser, and check API readiness at [http://localhost:4000/api/health](http://localhost:4000/api/health).
+- **Web Application:** [http://localhost:5173](http://localhost:5173)
+- **API Readiness Check:** [http://localhost:4000/api/health](http://localhost:4000/api/health)
 
-### Verification & Tests
+### 3. API Serving Modes
 
-- **Backend API tests:** `cd v2/web/backend && npm test`
-- **Frontend build & unit tests:** `cd v2/web/frontend && npm run build && npm run test:unit`
-- **Frontend E2E tests** *(requires built backend, release artifacts, and Chromium)*: `cd v2/web/frontend && npm run test:e2e`
-- **Python modeling tests:** `python -m pytest -v v2/statistical/tests v2/ml/tests`
+| Mode | Command (from `v2/web/backend`) | Data Served |
+|---|---|---|
+| **Release** *(Recommended)* | `npm run start:release` (`DATA_MODE=release`) | All 43 SHA-256-verified historical artifacts for Campaign Planner, Forecast Lab, Analytics, Model Performance, and XAI. |
+| **Analytics** | `npm run start:analytics` (`DATA_MODE=analytics`) | Precomputed historical EDA tables only (`v2/web/start-local.js` launches this mode together with Vite). |
+| **Fixture** | `npm start` (`DATA_MODE` unset) | Synthetic development fixture (`v2/web/fixtures/product.json`) for UI/API development; displays a synthetic-mode warning banner. |
 
-### Configuration
+### 4. Verification & Tests
+
+- **Backend build & test suite (79 tests):** `cd v2/web/backend && npm test`
+- **Frontend type-check & production build:** `cd v2/web/frontend && npm run build`
+- **Frontend unit tests:** `cd v2/web/frontend && npm run test:unit`
+- **Frontend E2E tests** *(requires built backend, release artifacts, and Chromium/Edge)*: `cd v2/web/frontend && npm run test:e2e`
+- **Python statistical & ML tests:** `python -m pytest -v v2/statistical/tests v2/ml/tests`
+
+### 5. Environment Variables
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `DATA_MODE` | *(unset -> `fixture`)* | Backend serving mode: `release` (`npm run start:release`), `analytics` (`npm run start:analytics`), or synthetic `fixture` (`npm start`). |
-| `VITE_API_PROXY` | `http://localhost:4000` | Target backend base URL proxied by Vite for `/api` requests. |
-| `CHROME_BIN` / `API_BASE_URL` | *(auto)* | Optional overrides for running frontend end-to-end tests (`npm run test:e2e`). |
+| `DATA_MODE` | *(unset → `fixture`)* | Selects backend serving mode: `release`, `analytics`, or `fixture`. |
+| `PORT` | `4000` | Port used by the Express backend server. |
+| `VITE_API_PROXY` | `http://localhost:4000` | Backend base URL proxied by Vite for `/api` requests. |
+| `CHROME_BIN` / `API_BASE_URL` | *(auto)* | Optional browser binary and API base URL overrides for `npm run test:e2e`. |
 
 ## Results & Evaluation
 
-All seven methods were evaluated on the identical final historical test window (`2013-09-01` to `2014-02-28`, `180` midnight origins, `4,320` hourly observations) from [`v2/comparison/scores.csv`](v2/comparison/scores.csv) and [`v2/docs/findings.md`](v2/docs/findings.md). MAE, RMSE, and Bias are reported in **kWh per complete home-hour**; Skill vs. Weekly is `1 − MAE_method / MAE_weekly`.
+All seven methods were evaluated on the identical final historical test window (**`2013-09-01` to `2014-02-28`**, **`180` midnight origins**, **`4,320` hourly observations**) from [`v2/comparison/scores.csv`](v2/comparison/scores.csv) and [`v2/docs/findings.md`](v2/docs/findings.md).
 
-| Rank | Method | Configuration | MAE (kWh) | RMSE (kWh) | Bias (kWh) | R² | Skill vs. Weekly |
-|---:|---|---|---:|---:|---:|---:|---:|
-| **1** | **XGBoost** *(frozen leader)* | `xgb_cal_int_lag_hist_default` | **0.016501** | **0.024626** | +0.001926 | **0.974217** | **+30.02%** |
-| **2** | **SARIMAX** | `sarimax_lag168` | 0.018827 | 0.028612 | +0.000538 | 0.965196 | +20.16% |
-| **3** | **Ridge Regression** | `ridge_cal_int_lag_hist_a0p1` | 0.019305 | 0.027804 | −0.004816 | 0.967133 | +18.13% |
-| **4** | **Weekly Naive** *(benchmark leader)* | `rule_v1` | 0.023580 | 0.035091 | −0.004334 | 0.947650 | 0.00% |
-| **5** | **Yesterday Naive** | `rule_v1` | 0.024478 | 0.039530 | −0.000562 | 0.933568 | −3.81% |
-| **6** | **Four-Week Mean** | `rule_v1` | 0.027476 | 0.039463 | −0.012724 | 0.933792 | −16.52% |
-| **7** | **ARIMA** | `arima_101` | 0.116570 | 0.149529 | −0.043197 | 0.049437 | −394.35% |
+> **Historical Exposure Disclosure:** This final test window was previously examined in V1 and serves as historical replay evidence rather than a genuinely unseen prospective holdout.
+
+### Final Historical Test Leaderboard (`4,320` hours)
+
+| Rank | Method | Type | Configuration | MAE (kWh) | RMSE (kWh) | Bias (kWh) | R² | Skill vs. Weekly |
+|---:|---|---|---|---:|---:|---:|---:|---:|
+| **1** | **XGBoost** *(frozen leader)* | Trained Model | `xgb_cal_int_lag_hist_default` | **0.016501** | **0.024626** | +0.001926 | **0.974217** | **+30.02%** |
+| **2** | **SARIMAX** | Trained Model | `sarimax_lag168` | 0.018827 | 0.028612 | +0.000538 | 0.965196 | +20.16% |
+| **3** | **Ridge Regression** | Trained Model | `ridge_cal_int_lag_hist_a0p1` | 0.019305 | 0.027804 | −0.004816 | 0.967133 | +18.13% |
+| **4** | **Weekly Naive** *(benchmark leader)* | Benchmark | `rule_v1` | 0.023580 | 0.035091 | −0.004334 | 0.947650 | 0.00% |
+| **5** | **Yesterday Naive** | Benchmark | `rule_v1` | 0.024478 | 0.039530 | −0.000562 | 0.933568 | −3.81% |
+| **6** | **Four-Week Mean** | Benchmark | `rule_v1` | 0.027476 | 0.039463 | −0.012724 | 0.933792 | −16.52% |
+| **7** | **ARIMA** | Trained Model | `arima_101` | 0.116570 | 0.149529 | −0.043197 | 0.049437 | −394.35% |
+
+**Metric Interpretation:**
+- **MAE & RMSE (`kWh per complete home-hour`, lower is better):** Average absolute error and root-mean-squared error (penalizing larger peak misses).
+- **Bias (`kWh`, closer to `0` is better):** Mean signed error (`prediction − actual`); positive values indicate slight over-prediction.
+- **R² (higher is better):** Continuous regression variance explained (`1 − SSE / SST`), not classification accuracy.
+- **Skill vs. Weekly (`1 − MAE_method / MAE_weekly`):** Relative MAE reduction over the strongest deterministic baseline (`Weekly Naive`).
 
 **Key Verified Takeaways:**
 
-- **Consistent Daily Gains:** `XGBoost` achieved lower daily MAE than `Weekly` on `125` of `180` final test days (`69.4%`) and ranked #1 in all six test months.
+- **Leading Trained Model (`XGBoost`):** Reduced MAE by **`30.02%`** and RMSE by **`29.82%`** relative to `Weekly Naive`, winning `125` of `180` test days (`69.4%`) and ranking #1 in all six test months.
 - **Horizon Complementarity:** `SARIMAX` ranked #1 at the earliest leads (`h=1` `00:00`: `0.006170`, `h=2` `01:00`: `0.008664`) by conditioning directly on the prior `23:00` observation via Kalman filtering, while `XGBoost` led at `17` of `24` horizons.
-- **Feature Engineering Dominance:** Adding admissible pre-origin lags and history features reduced final test MAE by `−76.87%` for Ridge, `−52.95%` for XGBoost, and `−21.53%` for SARIMAX compared to calendar-only baselines.
+- **Feature Engineering Dominance:** Adding admissible pre-origin lags and history summaries reduced final test MAE by `−76.87%` for Ridge, `−52.95%` for XGBoost, and `−21.53%` for SARIMAX compared to calendar-only baselines.
 - **Peak-Campaign Coverage:** Across `180` test days with a 2-hour campaign window, `XGBoost` and `Ridge` covered the daily peak hour on `179/180` days (`99.4%`), compared to `176/180` (`97.8%`) for `Same day last week` and `175/180` (`97.2%`) for fixed `18:00–20:00` hours.
 
 ## Limitations & Future Improvements
