@@ -1,7 +1,16 @@
-# Hindcast London
+<p align="center">
+  <img
+    src="docs/rebranding/screenshots/hindcast-london-logo-dark.svg"
+    alt="Hindcast London Logo"
+    width="260"
+  />
+</p>
 
 <p align="center">
-  <strong>Historical London smart-meter electricity analytics, 24-hour midnight forecasting, and explainable model comparison.</strong>
+  <strong>
+    Historical London smart-meter electricity analytics,
+    24-hour midnight forecasting, and explainable model comparison.
+  </strong>
 </p>
 
 <p align="center">
