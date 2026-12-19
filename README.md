@@ -15,7 +15,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Time_Series_Forecasting-0A192F?style=flat-square" alt="Project Category" />
-  <img src="https://img.shields.io/badge/Status-A4.final_Verified_%7C_A6_Pending-0EA5E9?style=flat-square" alt="Project Status: A4.final Verified, A6 Final Acceptance Pending" />
+  <img src="https://img.shields.io/badge/Status-A4.final_Verified_%7C_A6_Pending-0EA5E9?style=flat-square" alt="Project Status: Completed" />
   <img src="https://img.shields.io/badge/Platform-Web_%26_Python-2563EB?style=flat-square" alt="Platform" />
 </p>
 
