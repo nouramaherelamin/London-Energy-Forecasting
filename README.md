@@ -262,8 +262,7 @@ This project was developed as a collaborative team effort. Below is the breakdow
 - **Ahmed Mohamed Refaat:** Team leadership, scientific review, protocol governance, and integration.
 - **Bishoy Ashraf:** Machine learning modeling (`Ridge`, `XGBoost`), ML explainability, and unified model comparison.
 - **Joyce George:** Full-stack web development (Express backend API and React integration).
-- **Youssef Wael Mahmoud:** Data preparation, PySpark medallion pipeline, historical analytics, and feature engineering.
-- **Mohamed Hemdan:** Teaching Assistant & Project Mentor.
+- **Youssef Wael:** Data preparation, PySpark medallion pipeline, historical analytics, and feature engineering.
 
 ---
 
